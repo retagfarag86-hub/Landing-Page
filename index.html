@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- nav -->
+  <header class="navbar">
+    <div class="logo">
+        Sugar Rush🍓
+    </div>
+    <nav>
+        <a href="#home" class="nav-link active">Home</a>
+         <a href="#menu" class="nav-link ">Menu</a>
+          <a href="#about" class="nav-link ">About</a>
+    </nav>
+    <div class="nav-action">
+        <button class="cart-btn" id="cartBtn">
+            🛒 Cart
+            <span id="cartCount">0</span>
+        </button>
+
+        <button class="theme-btn" id="themeBtn">
+            🌙 Dark Mode
+        </button>
+
+    </div>
+  </header>
+
+<!-- hero section -->
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <span class="hero-label">
+            MADE WITH LOVE & SUGAR
+        </span>
+
+        <h1>
+            Life is short,<br>
+            eat something <span>sweet.</span>
+        </h1>
+
+        <p>
+            Discover delicious desserts made to bring
+            happiness to every moment.
+        </p>
+
+        <a href="#products" class="hero-btn">
+            Explore Desserts →
+        </a>
+
+    </div>
+
+    <div class="hero-image">
+        <img src="WhatsApp Image 2026-11-21 at 3.52.49 PM.jpeg"  width="300px" alt="Delicious cake">
+    </div>
+
+</section>
+<!-- product-->
+ <section class="product-section" id="products">
+    <div class="section-heading">
+        <span class="section-label">
+            OUR SWEET COOLECTION 
+        </span>
+        <h2>
+            Made to make you <span>smile</span>
+        </h2>
+        <p>
+            Your favorite desert are just one click away.
+        </p>
+    </div>
+ </section>
+ <!--search-->
+  <div class="shop-control">
+    <input
+                type="text"
+                id="searchInput"
+                placeholder="🔍 Search for your favorite dessert...">
+
+            <select id="categoryFilter">
+                <option value="all">All Desserts</option>
+                <option value="cakes">Cakes</option>
+                <option value="cookies">Cookies</option>
+                <option value="donuts">Donuts</option>
+            </select>
+
+        </div>
+  </div>
+<!--product container-->
+    <div class="product-grid" id="productGrid">
+        <div class="product-card" data-category="cakes">
+        
+
+                <div class="product-image">
+                    <img
+                        src="WhatsApp Image 2026-11-21 at 5.34.38 PM.jpeg"  width="200px"
+                        alt="Strawberry Cheesecake">
+
+                    <span class="product-tag">Bestseller</span>
+
+                    <button class="favorite-btn">♡</button>
+                </div>
+
+                <div class="product-info">
+
+                    <h3>Strawberry Cheesecake🍓 </h3>
+
+                    <p>Fresh strawberries & creamy cheese</p>
+
+                    <div class="product-bottom">
+                        <span class="price">$6.50</span>
+
+                        <button class="add-btn">
+                            Add to Cart +
+                        </button>
+                    </div>
+                </div>
+        
+    </div>
+<!--product2-->
+<div class="product-card" data-category="cakes">
+    <div class="product-image">
+        <img src="WhatsApp Image 2026-11-21 at 5.15.35 PM.jpeg" width="200px" alt="Choclate Browine">
+        <button class="favorite-btn">♡</button>
+    </div>
+    
+                <div class="product-info">
+                    <h3>Chocolate Brownie 🍫</h3>
+                    <p>Rich Chocolate with a soft center </p>
+                    <div class="product-bottom">
+                        <span class="price">$4.25</span>
+
+                        <button class="add-btn">
+                            Add to Cart +
+                        </button>
+                    </div>
+
+                    </div>
+</div>
+<!--product3-->
+
+<div class="product-card" data-category="cookies">
+    <div class="product-image">
+        <img src="Camera Roll\WhatsApp Image 2026-11-21 at 5.34.38 PM.jpeg
+        " width="200px" alt="macrons">
+        <span class="product-tag">New</span>
+        <button class="favorite-btn">♡</button>
+    </div>
+    <div class="product-info">
+        <h3>French Macarons🍒🎀 </h3>
+        <p>
+            Colorful and delicate French treats
+        </p>
+        <div class="product-bottom">
+                        <span class="price">$5.00</span>
+
+                        <button class="add-btn">
+                            Add to Cart +
+                        </button>
+                    </div>
+    </div>
+
+</div>
+<!--product4-->
+<div class="product-card" data-category="cakes">
+
+                <div class="product-image">
+                    <img
+                        src="WhatsApp Image 2026-11-21 at 5.43.36 PM.jpeg"  width="200px" 
+                        alt="Cupcakes">
+
+                    <button class="favorite-btn">♡</button>
+                </div>
+
+                <div class="product-info">
+
+                    <h3>Vanilla Cupcakes🧁 </h3>
+
+                    <p>Soft cake with creamy frosting</p>
+
+                    <div class="product-bottom">
+                        <span class="price">$3.75</span>
+
+                        <button class="add-btn">
+                            Add to Cart +
+                        </button>
+                    </div>
+
+                </div>
+</div>
+<!--product 5--> 
+<div class="product-card" data-category="donuts"  >
+    <div class="product-image">
+        <img src="WhatsApp Image 2026-11-21 at 5.15.36 PM.jpeg" width="200px" alt="donuts">
+        <span class="product-tag">Popular</span>
+        <button class="favorite-btn">♡</button>
+        
+    </div>
+    <div class="product-info">
+        <h3>Chocolate Donuts🥯🍩</h3>
+        <p>Chocolate glaze & colorful sprinkles</p>
+        <div class="product-bottom">
+            <span class="price">$2.90</span>
+            <button class="add-btn">
+                            Add to Cart +
+                        </button>
+
+        </div>
+    </div>
+</div>            
+<!--product 6-->
+<div class="product-card" data-category="cakes">
+    <div class="product-image">
+        <img src="WhatsApp Image 2026-11-21 at 5.34.39 PM.jpeg" width="200px" alt="Pancakes">
+        <button class="favorite-btn">♡</button>
+    </div>
+    <div class="product-info">
+        <h3>Sweet Pancakes🥞</h3>
+        <p>
+            Honey. barries & fluffy Pancakes🥞
+        </p>
+        <div class="product-bottom">
+             <span class="price">$7.20</span>
+            <button class="add-btn">
+                            Add to Cart +
+                        </button>
+
+        </div>
+    </div>
+</div>
+    </div>
+<!--cart section-->
+<section class="cart-section" id="cart">
+    <div class="section-heading">
+        <span class="section-label">
+            YOUR FAVORITES
+        </span>
+        <h2>Shopping<span>Cart</span></h2>
+        <p>Review your delicious choices.</p>
+    </div>
+    <div id="cartItems">
+        <!--js display cart item here-->
+    </div>
+    <div class="cart-summery">
+        <h3>Order Summery </h3>
+        <p>
+            Total:
+            <span id="totalPrice">&0.00</span>
+        </p>
+        <button id="submitBtn">
+            Submit Order
+        </button>
+    </div>
+    
+</section>
+<!--about section-->
+<section class="about-section" id="about">
+    <div class="about-image">2
+        <img src="WhatsApp Image 2026-11-21 at 8.09.07 PM.jpeg" alt="SUGAR" width="300px">
+    </div>
+    <div class="about-content">
+        <span>ABOUT SUGAR RUSH🍓</span>
+<h2>A little sweetness goes a long way 🍓</h2>
+<p>At Sugar Rush🍓, we believe every dessert deserves to be a special moment.
+    Our treats are made with love and happiness in every bite.
+</p>
+    </div>
+    </div>
+    
+    
+</section>
+
+    
+<!--why choose us-->
+<section class="why-section">
+    <div class="section-heading">
+        <h2>Why Choose Us?</h2>
+        <p>Sweetness made with love.♡</p>
+    </div>
+    <div class="why-container">
+        <div class="why-card">
+            <h3>🍰 Fresh Desserts</h3>
+            <p>Fresh ingredents and delicious taste.</p>
+        </div>
+        <div class="why-card">
+            <h3>💗 Made With Love</h3>
+            <p>Swwet treats made to make my happy.</p>
+        </div>
+    </div>
+    
+</section>
+
+<!--footer-->
+<footer class="footer">
+    <p>
+        Made with 🍓♡ and sugar | Sugar Rush © 2026
+    </p>
+</footer>
+
+
+<button id="backToTop">↑</button>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
